@@ -1,0 +1,35 @@
+{
+  "name": "palmchain",
+  "version": "1.0.0",
+  "description": "This repository contains Solidity smart contracts for a Vietnam real‑estate timeshare tokenization platform (MVP):",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "indexer": "node scripts/indexer.js",
+    "deploy:testnet": "npx hardhat run scripts/deploy-u2u.js --network u2uTestnet",
+    "deploy:mainnet": "npx hardhat run scripts/deploy-u2u.js --network u2uMainnet",
+    "pin:json": "node scripts/pinata.js json",
+    "pin:file": "node scripts/pinata.js file"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@tailwindcss/postcss": "^4.1.13",
+    "autoprefixer": "^10.4.21",
+    "hardhat": "^2.22.0",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.13"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.4.0",
+    "@supabase/supabase-js": "^2.57.4",
+    "axios": "^1.7.4",
+    "dotenv": "^17.2.2",
+    "ethers": "^6.0.0",
+    "form-data": "^4.0.0"
+  }
+}
+

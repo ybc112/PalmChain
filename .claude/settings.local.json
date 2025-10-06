@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mv:*)",
+      "Bash(rm:*)",
+      "Bash(chmod:*)",
+      "Bash(convert:*)",
+      "Bash(tree:*)",
+      "Bash(find:*)",
+      "Bash(cat package.json)"
+    ],
+    "deny": []
+  }
+}
